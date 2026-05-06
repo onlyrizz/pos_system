@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Street Food POS System</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+  <h1>Welcome to the rizz canteen! Here are our street foods menu.</h1>
+  <p>Prices are shown below. Click the <strong>Done</strong> button once you’re sure with your orders.</p>
+
+  <div id="menu"></div>
+
+  <h2>Add a food item</h2>
+  <label for="choice">Choice:</label><br>
+  <select id="choice">
+    <option value="Kwek-Kwek">Kwek-Kwek</option>
+    <option value="Fishball">Fishball</option>
+    <option value="Kikiam">Kikiam</option>
+    <option value="Kikiam">Fries</option>
+    <option value="Kikiam">Burger</option>
+  </select><br><br>
+
+  <label for="quantity">Quantity:</label><br>
+  <input type="number" id="quantity" min="1" value="1"><br><br>
+
+  <button onclick="addItem()">Add a food item</button>
+  <button onclick="doneOrder()">Done</button>
+
+  <h2>Order Summary</h2>
+  <ul id="orderList"></ul>
+  <p id="total">Total: ₱0</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
